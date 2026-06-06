@@ -1,0 +1,58 @@
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.exe.config
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.exe
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.pdb
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.AssemblyReference.cache
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.Properties.Resources.resources
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentEntry.resources
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.GenerateResource.cache
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.CoreCompileInputs.cache
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.exe
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.pdb
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.SubjectEntry.resources
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentEnrollmentEntry.resources
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.SubjectScheduleEntry.resources
+G:\My Drive\APPSDEV\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.LoginController.resources
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.exe.config
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.exe
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.pdb
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.AssemblyReference.cache
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.LoginController.resources
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.Properties.Resources.resources
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentEnrollmentEntry.resources
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentEntry.resources
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.SubjectEntry.resources
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.SubjectScheduleEntry.resources
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.GenerateResource.cache
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.CoreCompileInputs.cache
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.exe
+D:\School\APPSDEV\New folder\EnrollmentSystem\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.pdb
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.exe.config
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.exe
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.pdb
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.AssemblyReference.cache
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.Properties.Resources.resources
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentEnrollmentEntry.resources
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentEntry.resources
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.SubjectEntry.resources
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.SubjectScheduleEntry.resources
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.GenerateResource.cache
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.CoreCompileInputs.cache
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.exe
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.pdb
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentGradeEntry.resources
+D:\School\APPSDEV\New folder\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.MenuEntry.resources
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.exe.config
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.exe
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\bin\Debug\EnrollmentSystem.pdb
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.AssemblyReference.cache
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.MenuEntry.resources
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.Properties.Resources.resources
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentEnrollmentEntry.resources
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentEntry.resources
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.StudentGradeEntry.resources
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.SubjectEntry.resources
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.SubjectScheduleEntry.resources
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.GenerateResource.cache
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.exe
+C:\Users\Ken\OneDrive\Desktop\PROJECTS\EnrollmentSystem(ROMANGGAR-FLORES)\EnrollmentSystemKenDar\EnrollmentSystem\EnrollmentSystem\obj\Debug\EnrollmentSystem.pdb
